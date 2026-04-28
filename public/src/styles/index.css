@@ -1,0 +1,132 @@
+.sessao-iframes h2 {
+    margin-bottom: 1px;
+    font-size: 28px;
+    color: #2c3e50;
+}
+
+.iframes-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.iframe-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.iframe-item:hover {
+    transform: translateY(-5px);
+}
+
+.iframe-item h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: #34495e;
+}
+
+.iframe-item iframe {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+.sessao-links {
+    margin: 40px auto;
+    max-width: 700px;
+    background-color: #2c3e50;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.sessao-links h2 {
+    margin-bottom: 30px;
+    font-size: 28px;
+    color: #ffffff;
+}
+
+.sessao-links ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.sessao-links li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #34495e;
+}
+
+.sessao-links a {
+    text-decoration: none;
+    color: #2c3e50;
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 15px;
+    transition: all 0.3s ease;
+}
+
+.sessao-links a:hover {
+    color: #2980b9;
+    transform: translateY(-3px);
+}
+
+.sessao-fotos {
+    margin: 40px auto;
+    max-width: 1250px;
+    background-color: #2c3e50;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.sessao-fotos ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.sessao-fotos li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.sessao-fotos img {
+    width: 200px;
+    height: 200px;
+    margin-top: 20px;
+}
+
+.sessao-fotos img:hover {
+    transform: translateY(-5px);
+}
+
+p {
+    font-size: 20px;
+}
